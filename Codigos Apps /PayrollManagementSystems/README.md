@@ -1,3 +1,3 @@
-# Payroll-Management-Systems_GUI
-Simple payroll manager in which we give the employee's name, address, zip code, gender, basic pay, overtime, employer's name.
-The employee is assigned his individual number, the gross remuneration, the net remuneration, the payroll tax and the pay day are given.
+# Payroll GUI Reference
+
+This project is maintained separately: [Payroll GUI Reference](https://github.com/jcmloiacono/python-payroll-tkinter-reference).

@@ -1,0 +1,48 @@
+# Python3 Personal
+
+Historical Python exercises and projects. Some examples have been separated into independent repositories; unfinished exercises, reference material and data remain here. The original source is available in this repository’s history.
+
+## Independent repositories
+
+- [flask-multipage-website](https://github.com/jcmloiacono/flask-multipage-website)
+- [kivy-inventory-prototype](https://github.com/jcmloiacono/kivy-inventory-prototype)
+- [opencv-face-detection](https://github.com/jcmloiacono/opencv-face-detection)
+- [pygame-pong-practice](https://github.com/jcmloiacono/pygame-pong-practice)
+- [python-caesar-cipher](https://github.com/jcmloiacono/python-caesar-cipher)
+- [python-counting-valleys](https://github.com/jcmloiacono/python-counting-valleys)
+- [python-dated-file-creator](https://github.com/jcmloiacono/python-dated-file-creator)
+- [python-diagonal-difference](https://github.com/jcmloiacono/python-diagonal-difference)
+- [python-guest-check-in](https://github.com/jcmloiacono/python-guest-check-in)
+- [python-grade-rounding](https://github.com/jcmloiacono/python-grade-rounding)
+- [python-hangman-game](https://github.com/jcmloiacono/python-hangman-game)
+- [python-hourglass-sum](https://github.com/jcmloiacono/python-hourglass-sum)
+- [python-hsl-rgb-converter](https://github.com/jcmloiacono/python-hsl-rgb-converter)
+- [python-jumping-on-clouds](https://github.com/jcmloiacono/python-jumping-on-clouds)
+- [python-keyword-ranking-prototype](https://github.com/jcmloiacono/python-keyword-ranking-prototype)
+- [python-list-rotation](https://github.com/jcmloiacono/python-list-rotation)
+- [python-mini-max-sum](https://github.com/jcmloiacono/python-mini-max-sum)
+- [python-morse-code-converter](https://github.com/jcmloiacono/python-morse-code-converter)
+- [python-pagination-helper](https://github.com/jcmloiacono/python-pagination-helper)
+- [python-palindrome-checker](https://github.com/jcmloiacono/python-palindrome-checker)
+- [python-pangram-checker](https://github.com/jcmloiacono/python-pangram-checker)
+- [python-parentheses-validator](https://github.com/jcmloiacono/python-parentheses-validator)
+- [python-payroll-tkinter-reference](https://github.com/jcmloiacono/python-payroll-tkinter-reference)
+- [python-pizza-order-demo](https://github.com/jcmloiacono/python-pizza-order-demo)
+- [python-plus-minus](https://github.com/jcmloiacono/python-plus-minus)
+- [python-pyqt-state-demo](https://github.com/jcmloiacono/python-pyqt-state-demo)
+- [python-quartile-calculator](https://github.com/jcmloiacono/python-quartile-calculator)
+- [python-repeat-dice-game](https://github.com/jcmloiacono/python-repeat-dice-game)
+- [python-restaurant-menu](https://github.com/jcmloiacono/python-restaurant-menu)
+- [python-spanish-date-formatter](https://github.com/jcmloiacono/python-spanish-date-formatter)
+- [python-staircase-pattern](https://github.com/jcmloiacono/python-staircase-pattern)
+- [python-three-values-dice](https://github.com/jcmloiacono/python-three-values-dice)
+- [python-ticket-change](https://github.com/jcmloiacono/python-ticket-change)
+- [python-time-format-converter](https://github.com/jcmloiacono/python-time-format-converter)
+- [python-tkinter-calculator](https://github.com/jcmloiacono/python-tkinter-calculator)
+- [python-tkinter-sqlite-crud](https://github.com/jcmloiacono/python-tkinter-sqlite-crud)
+- [python-tkinter-text-editor](https://github.com/jcmloiacono/python-tkinter-text-editor)
+- [python-turtle-pong](https://github.com/jcmloiacono/python-turtle-pong)
+- [python-weather-app](https://github.com/jcmloiacono/python-weather-app)
+- [python-youtube-id-extractor](https://github.com/jcmloiacono/python-youtube-id-extractor)
+
+Source versions before the separation can be found at commit [`fbce801`](https://github.com/jcmloiacono/Python3-Personal/tree/fbce801798183ad34e96637408de32207885a684).
