@@ -43,6 +43,7 @@ Historical Python exercises and projects. Some examples have been separated into
 - [python-tkinter-text-editor](https://github.com/jcmloiacono/python-tkinter-text-editor)
 - [python-turtle-pong](https://github.com/jcmloiacono/python-turtle-pong)
 - [python-weather-app](https://github.com/jcmloiacono/python-weather-app)
+- [python-twitter-automation-legacy](https://github.com/jcmloiacono/python-twitter-automation-legacy)
 - [python-youtube-id-extractor](https://github.com/jcmloiacono/python-youtube-id-extractor)
 
 Source versions before the separation can be found at commit [`fbce801`](https://github.com/jcmloiacono/Python3-Personal/tree/fbce801798183ad34e96637408de32207885a684).
